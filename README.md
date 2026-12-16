@@ -71,7 +71,7 @@ If the birthday is tonight, a service can do the layout for you. Honest comparis
 
 Disclosure: this kit is made by Natalia Zakrzhevskaia, founder of [FanClubMag](https://fanclubmag.com), a personalized magazine service: 12 to 28 pages about one person from your photos and your own words, digital (PDF, page-turning link and a print-at-home kit), ready the same day, $19. Friends can add notes through one link. It is digital only and does not ship printed copies. The kit works fully without it.
 
-Related free guides: [what I love about you book prompts](https://fanclubmag.com/guides/what-i-love-about-you-book-prompts/), [questions to ask grandparents](https://fanclubmag.com/guides/questions-to-ask-grandparents/), [DIY magazine about a friend](https://fanclubmag.com/guides/diy-magazine-about-a-friend/), [how to make a memory book](https://fanclubmag.com/guides/how-to-make-a-memory-book/), [free magazine cover maker](https://fanclubmag.com/cover-maker/).
+Related free guides: [what I love about you book prompts](https://fanclubmag.com/guides/what-i-love-about-you-book-prompts/), [questions to ask grandparents](https://fanclubmag.com/guides/questions-to-ask-grandparents/), [DIY magazine about a friend](https://fanclubmag.com/guides/diy-magazine-about-a-friend/), [how to make a memory book](https://fanclubmag.com/guides/how-to-make-a-memory-book/), [free magazine cover maker](https://fanclubmag.com/cover-maker/). Full list: [`docs/fanclubmag-guides.md`](docs/fanclubmag-guides.md).
 
 ## Contributing
 
