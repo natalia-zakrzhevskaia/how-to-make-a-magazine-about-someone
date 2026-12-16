@@ -1,0 +1,169 @@
+{
+  "license": "CC BY 4.0",
+  "source": "https://github.com/natalia-zakrzhevskaia/how-to-make-a-magazine-about-someone",
+  "questions": {
+    "best-friend": {
+      "The start": [
+        "How did you meet? What did you think of them that first day?",
+        "When did you realise \"oh, this is my person\"?",
+        "What is the oldest photo you have together, and what was happening?"
+      ],
+      "Who they are": [
+        "Three words that describe them. Why those three?",
+        "What are they like at 2 a.m., on a road trip, at a party, when you are sad?",
+        "What do they always order, always say, always forget?",
+        "Their most iconic outfit or era?"
+      ],
+      "Your story": [
+        "The story you always tell about them.",
+        "A trip, night or day you will never forget.",
+        "The funniest fight or misunderstanding you have had.",
+        "The most iconic text they have ever sent you (screenshot it)."
+      ],
+      "Inside jokes (for the dictionary page)": [
+        "Words or phrases that only the two of you understand, and what they mean.",
+        "Nicknames, and where they came from."
+      ],
+      "Numbers (only real ones)": [
+        "Years of friendship, cities visited together, concerts, voice notes per day."
+      ],
+      "The letter": [
+        "What do you want to thank them for?",
+        "What do you wish for them this year?",
+        "What do you never say out loud but want them to know?"
+      ]
+    },
+    "coworker": {
+      "Questions": [
+        "One memory of working with them.",
+        "One thing they taught you.",
+        "One word to describe them at work.",
+        "What will the office miss most?",
+        "What do you wish them in the next chapter?",
+        "Years at the company, projects shipped, cities visited for work, coffees (only real numbers).",
+        "Their famous phrases in meetings.",
+        "Their career in five milestones."
+      ]
+    },
+    "dad": {
+      "Him": [
+        "Three words that describe him. Ask everyone in the family for theirs.",
+        "His catchphrases, dad jokes, and the advice he repeats.",
+        "His tools, his car, his team, his music: what he is into and why.",
+        "How he shows love without saying it."
+      ],
+      "Memories": [
+        "Your earliest memory with him.",
+        "Something he taught you to do (ride a bike, drive, cook, fix something).",
+        "The trip or day everyone in the family still talks about.",
+        "The time he surprised you."
+      ],
+      "His story (ask him if you can)": [
+        "What did he want to be as a kid?",
+        "His first job, first car, first home.",
+        "How he met mom (or the story he tells about it)."
+      ],
+      "Numbers (only real ones)": [
+        "Years married, years at work, kilometres driven on family trips, fish caught."
+      ],
+      "The letter": [
+        "What he did that you understand better now.",
+        "What you want him to know."
+      ]
+    },
+    "friends-and-family-notes": {
+      "Questions": [
+        "Your favourite memory with [Name], in a few sentences.",
+        "One thing you want to say to [Name] for this [birthday / wedding / farewell]."
+      ]
+    },
+    "grandparents": {
+      "Childhood": [
+        "Where did you grow up? Describe the house, the street, the kitchen.",
+        "What did you eat on an ordinary day, and on holidays?",
+        "What games did you play? Who were your friends?",
+        "What were your parents like? Your grandparents?",
+        "What did you want to be when you grew up?"
+      ],
+      "Teens and twenties": [
+        "What was school like? A teacher you remember?",
+        "Your first job and your first pay. What did you buy?",
+        "What music did you dance to? What did you wear to go out?",
+        "How did you meet Grandpa/Grandma? First impression?",
+        "Your wedding day: what do you remember most?"
+      ],
+      "Building a life": [
+        "Your first home together.",
+        "What was it like when your first child was born?",
+        "The hardest year, and how you got through it. (optional)",
+        "A decision that changed everything.",
+        "The work you were proudest of."
+      ],
+      "Later years": [
+        "What is the best part of being a grandparent?",
+        "What has changed most in the world since you were young?",
+        "What has not changed at all?"
+      ],
+      "Wisdom": [
+        "The best advice you ever got.",
+        "What do you want your grandchildren to know?",
+        "What makes a good life?"
+      ]
+    },
+    "mom": {
+      "Her": [
+        "Three words that describe her. Ask each sibling for their three.",
+        "What does she always say? (phrases, warnings, blessings: the dictionary page)",
+        "Her signature dish, and the story behind it.",
+        "What is she like when she is proud of you?",
+        "What was she like before she was a mom? (photos from then, if you have them)"
+      ],
+      "Memories": [
+        "Your earliest memory of her.",
+        "A time she showed up for you when it mattered.",
+        "The funniest thing she has ever done.",
+        "A tradition she started that you will keep."
+      ],
+      "What she taught you": [
+        "Advice she gave that you only understood later.",
+        "Something you do exactly like her."
+      ],
+      "Numbers (only real ones)": [
+        "Kids, grandkids, years at her job, cities lived in, birthdays she organised."
+      ],
+      "The letter": [
+        "What you want to thank her for, specifically.",
+        "What you never said but want her to read."
+      ]
+    },
+    "partner": {
+      "How it started": [
+        "Where and how did you meet? Who spoke first?",
+        "Your first date: where, what you wore, what went wrong, what went right.",
+        "When did you know?",
+        "The first message you sent each other (scroll back, screenshot it)."
+      ],
+      "Them": [
+        "Three things you noticed about them early that are still true.",
+        "What do they do that nobody else sees?",
+        "Their habits you secretly love (and the ones you pretend to hate).",
+        "What are they like when they are excited about something?"
+      ],
+      "Us": [
+        "Your best trip together.",
+        "Your small rituals: Sunday mornings, the show you watch, the coffee order you know by heart.",
+        "The hardest moment you got through together (optional).",
+        "Your song. Why that one?",
+        "Inside jokes and pet names, and where they came from."
+      ],
+      "Numbers (only real ones)": [
+        "Days together, countries, homes, pets, photos in your camera roll of them."
+      ],
+      "The letter": [
+        "What has changed in you since you met them?",
+        "What are you looking forward to with them?",
+        "Finish the sentence: \"I love you because ___\" five times."
+      ]
+    }
+  }
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magazine about someone: printable template</title>
+<!--
+  HOW TO USE
+  1. Edit magazine.js (copy magazine.example.js) next to this file.
+     Put the photos in this folder too and reference them by file name.
+  2. Open this file in Chrome.
+  3. Print (Cmd/Ctrl+P) -> Save as PDF, margins "None", "Background graphics" on.
+  Paper size comes from magazine.js ("paper": "A4" or "Letter").
+
+  The data lives in a .js file (not .json) so the template works when opened
+  straight from disk: browsers block reading local .json files from file:// pages.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Page size is set by JS from MAGAZINE.paper; these are A4 defaults. */
+  :root { --w: 210mm; --h: 297mm; --ink: #1b1b1b; --accent: #c8102e; --paper: #fbf8f3; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ddd; font-family: Inter, Arial, sans-serif; color: var(--ink); }
+  .page {
+    width: var(--w); height: var(--h); margin: 12mm auto; background: var(--paper);
+    position: relative; overflow: hidden; padding: 18mm 16mm; page-break-after: always;
+    box-shadow: 0 2px 12px rgba(0,0,0,.15);
+  }
+  @media print { body { background: none; } .page { margin: 0; box-shadow: none; } .screen-only { display: none; } }
+  h1, h2, h3, .serif { font-family: "Playfair Display", Georgia, serif; }
+  .kicker { font-size: 9pt; letter-spacing: .25em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  .folio { position: absolute; bottom: 9mm; left: 16mm; right: 16mm; display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .15em; text-transform: uppercase; color: #777; }
+  .photo { background: #e8e1d6 center/cover no-repeat; position: relative; }
+  .photo.empty::after { content: attr(data-name); position: absolute; inset: 0; display: grid; place-items: center; font-size: 9pt; color: #9a8f80; text-align: center; padding: 4mm; }
+  .caption { font-size: 8.5pt; font-style: italic; color: #555; margin-top: 2mm; }
+
+  /* Cover */
+  .cover { padding: 0; color: #fff; }
+  .cover .photo { position: absolute; inset: 0; }
+  .cover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,0) 60%, rgba(0,0,0,.55) 100%); }
+  .cover .masthead { position: absolute; top: 10mm; left: 0; right: 0; text-align: center; font-family: "Playfair Display", serif; font-weight: 900; font-size: 88pt; line-height: .9; letter-spacing: -.02em; text-transform: uppercase; }
+  .cover .issue { position: absolute; top: 44mm; left: 0; right: 0; text-align: center; font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; }
+  .cover .lines { position: absolute; left: 14mm; bottom: 18mm; width: 95mm; }
+  .cover .lines div { font-family: "Playfair Display", serif; font-size: 15pt; line-height: 1.15; margin-top: 5mm; }
+  .cover .lines div:first-child { font-size: 22pt; font-weight: 700; }
+
+  /* Contents */
+  .toc-row { display: flex; gap: 6mm; padding: 4mm 0; border-bottom: 1px solid #d8d0c4; }
+  .toc-row b { font-family: "Playfair Display", serif; font-size: 26pt; color: var(--accent); width: 18mm; }
+  .toc-row span { font-size: 11pt; padding-top: 3mm; }
+
+  /* Text pages */
+  .text { font-size: 10.5pt; line-height: 1.6; }
+  .text p { margin: 0 0 3.5mm; }
+  .two-col { column-count: 2; column-gap: 8mm; }
+  .big-title { font-size: 40pt; line-height: 1; margin: 4mm 0 6mm; }
+  .pull { font-family: "Playfair Display", serif; font-style: italic; font-size: 20pt; line-height: 1.25; color: var(--accent); border-top: 2px solid var(--accent); border-bottom: 2px solid var(--accent); padding: 4mm 0; margin: 6mm 0; }
+  .signature { font-family: "Playfair Display", serif; font-style: italic; font-size: 16pt; margin-top: 8mm; }
+
+  /* Lists */
+  .reasons { counter-reset: r; list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 8mm; }
+  .reasons li { counter-increment: r; break-inside: avoid; margin-bottom: 5mm; font-size: 10.5pt; line-height: 1.45; }
+  .reasons li::before { content: counter(r, decimal-leading-zero); display: block; font-family: "Playfair Display", serif; font-weight: 900; font-size: 22pt; color: var(--accent); }
+  .dict dt { font-family: "Playfair Display", serif; font-weight: 700; font-size: 17pt; margin-top: 5mm; }
+  .dict dt i { font-family: Inter, sans-serif; font-weight: 400; font-size: 9pt; color: #777; margin-left: 2mm; }
+  .dict dd { margin: 1mm 0 0; font-size: 10.5pt; line-height: 1.5; }
+  .dict dd em { color: #666; }
+  .numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm 10mm; margin-top: 8mm; }
+  .numbers b { display: block; font-family: "Playfair Display", serif; font-weight: 900; font-size: 54pt; line-height: 1; color: var(--accent); }
+  .numbers span { font-size: 10.5pt; }
+  .qa dt { font-weight: 600; font-size: 10pt; color: var(--accent); margin-top: 5mm; text-transform: uppercase; letter-spacing: .08em; }
+  .qa dd { margin: 1.5mm 0 0; font-size: 11pt; line-height: 1.55; }
+  .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; margin-top: 6mm; }
+  .quotes blockquote { margin: 0; font-size: 10.5pt; line-height: 1.5; border-left: 3px solid var(--accent); padding-left: 4mm; }
+  .quotes cite { display: block; margin-top: 2mm; font-style: normal; font-weight: 600; font-size: 9pt; }
+  .grid { display: grid; gap: 4mm; height: calc(var(--h) - 60mm); margin-top: 6mm; }
+
+  /* Back cover */
+  .back { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: var(--ink); color: #fff; }
+  .back .serif { font-size: 30pt; }
+
+  .help { max-width: 210mm; margin: 12mm auto 0; font-size: 11pt; line-height: 1.5; background: #fff; padding: 6mm 8mm; }
+</style>
+</head>
+<body>
+<div class="help screen-only" id="help"></div>
+<div id="mag"></div>
+
+<script src="magazine.js"></script>
+<script>
+/* Small helpers: escape text so data can never inject HTML. */
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function paras(t) { return String(t || '').split(/\n\s*\n/).map(p => '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>').join(''); }
+/* A photo box: shows the file if given, or a labelled placeholder. */
+function photo(file, style) {
+  if (!file) return '<div class="photo empty" style="' + (style || '') + '" data-name="photo"></div>';
+  return '<div class="photo" style="background-image:url(\'' + esc(file) + '\');' + (style || '') + '"></div>';
+}
+
+/* One renderer per page type. Each returns the inner HTML of a page. */
+const PAGES = {
+  cover: (p, m) => ({ cls: 'cover', html:
+    photo(p.photo) + '<div class="shade"></div>' +
+    '<div class="masthead">' + esc(p.masthead || m.name) + '</div>' +
+    '<div class="issue">' + esc(p.issue || 'Issue 01') + ' · ' + esc(p.date || '') + '</div>' +
+    '<div class="lines">' + (p.lines || []).map(l => '<div>' + esc(l) + '</div>').join('') + '</div>' }),
+
+  contents: (p, m, all) => ({ html:
+    '<div class="kicker">Inside this issue</div><h1 class="big-title">Contents</h1>' +
+    all.map((q, i) => {
+      // Pages without their own title get a default name; cover, contents and back are left out.
+      const t = q.title || ({ editor: "Editor's letter", story: 'Cover story', interview: 'The interview', reasons: 'Reasons we love you', dictionary: 'The dictionary', numbers: 'In numbers', photos: 'Gallery', quotes: 'Friends and family', letter: 'The letter' })[q.type];
+      return t ? '<div class="toc-row"><b>' + String(i + 1).padStart(2, '0') + '</b><span>' + esc(t) + '</span></div>' : '';
+    }).join('') }),
+
+  editor: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || "Editor's letter") + '</div><h1 class="big-title">' + esc(p.title || 'Why this issue exists') + '</h1>' +
+    '<div class="text" style="max-width:130mm">' + paras(p.text) + '</div>' +
+    '<div class="signature">' + esc(p.signed || '') + '</div>' }),
+
+  story: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'Cover story') + '</div><h1 class="big-title">' + esc(p.title) + '</h1>' +
+    (p.photo ? photo(p.photo, 'height:95mm;margin-bottom:5mm') : '') +
+    (p.pull ? '<div class="pull">' + esc(p.pull) + '</div>' : '') +
+    '<div class="text two-col">' + paras(p.text) + '</div>' }),
+
+  interview: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'The interview') + '</div><h1 class="big-title">' + esc(p.title) + '</h1>' +
+    '<dl class="qa">' + (p.qa || []).map(x => '<dt>' + esc(x.q) + '</dt><dd>' + esc(x.a) + '</dd>').join('') + '</dl>' }),
+
+  reasons: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'The list') + '</div><h1 class="big-title">' + esc(p.title || 'Reasons we love you') + '</h1>' +
+    '<ol class="reasons">' + (p.items || []).map(r => '<li>' + esc(r) + '</li>').join('') + '</ol>' }),
+
+  dictionary: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'Lost in translation') + '</div><h1 class="big-title">' + esc(p.title || 'The dictionary') + '</h1>' +
+    '<dl class="dict">' + (p.entries || []).map(e => '<dt>' + esc(e.word) + '<i>' + esc(e.kind || '') + '</i></dt><dd>' + esc(e.meaning) + (e.example ? ' <em>“' + esc(e.example) + '”</em>' : '') + '</dd>').join('') + '</dl>' }),
+
+  numbers: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'By the numbers') + '</div><h1 class="big-title">' + esc(p.title || 'In numbers') + '</h1>' +
+    '<div class="numbers">' + (p.items || []).map(n => '<div><b>' + esc(n.n) + '</b><span>' + esc(n.label) + '</span></div>').join('') + '</div>' }),
+
+  photos: (p) => {
+    const files = p.photos || [], cols = files.length <= 2 ? 1 : 2;
+    return { html:
+      (p.title ? '<div class="kicker">' + esc(p.kicker || 'Gallery') + '</div><h2 style="font-size:26pt;margin:2mm 0 0">' + esc(p.title) + '</h2>' : '') +
+      '<div class="grid" style="grid-template-columns:repeat(' + cols + ',1fr)">' + files.map(f => photo(f)).join('') + '</div>' +
+      (p.caption ? '<div class="caption">' + esc(p.caption) + '</div>' : '') };
+  },
+
+  quotes: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'Word on the street') + '</div><h1 class="big-title">' + esc(p.title || ('We asked ' + (p.items || []).length + ' people')) + '</h1>' +
+    '<div class="quotes">' + (p.items || []).map(q => '<blockquote>' + esc(q.text) + '<cite>' + esc(q.name) + '</cite></blockquote>').join('') + '</div>' }),
+
+  letter: (p) => ({ html:
+    '<div class="kicker">' + esc(p.kicker || 'The letter') + '</div><h1 class="big-title">' + esc(p.title || ('Dear ' + (p.to || ''))) + '</h1>' +
+    '<div class="text" style="max-width:140mm;font-size:12pt;white-space:pre-wrap">' + esc(p.text) + '</div>' +
+    '<div class="signature">' + esc(p.signed || '') + '</div>' }),
+
+  back: (p) => ({ cls: 'back', html:
+    '<div class="kicker" style="color:#fff">' + esc(p.issue || 'Issue 01') + '</div><div class="serif">' + esc(p.line || 'Price: priceless.') + '</div>' })
+};
+
+function render() {
+  const m = window.MAGAZINE; if (!m) return;
+  // Paper size: A4 (default) or US Letter.
+  const letter = String(m.paper || '').toLowerCase() === 'letter';
+  document.documentElement.style.setProperty('--w', letter ? '8.5in' : '210mm');
+  document.documentElement.style.setProperty('--h', letter ? '11in' : '297mm');
+  const st = document.createElement('style'); st.textContent = '@page { size: ' + (letter ? 'letter' : 'A4') + '; margin: 0; }'; document.head.appendChild(st);
+  if (m.accent) document.documentElement.style.setProperty('--accent', m.accent);
+
+  const pages = m.pages || [];
+  document.getElementById('mag').innerHTML = pages.map((p, i) => {
+    const r = PAGES[p.type]; if (!r) return '';
+    const out = r(p, m, pages);
+    const folio = (p.type === 'cover' || p.type === 'back') ? '' : '<div class="folio"><span>' + esc(m.name) + '</span><span>' + (i + 1) + '</span></div>';
+    return '<section class="page ' + (out.cls || '') + '">' + out.html + folio + '</section>';
+  }).join('');
+
+  // Remind about saddle-stitch page counts (screen only).
+  const n = pages.length, help = document.getElementById('help');
+  if (n % 4 && help) help.innerHTML += (help.innerHTML ? '<br>' : '') + n + ' pages. For a stapled booklet use a multiple of 4 (12, 16, 20, 24, 28): add or remove ' + (4 - n % 4) + ' page(s) or ' + (n % 4) + ' page(s).';
+  if (help && !help.innerHTML) help.remove();
+}
+// Use magazine.js if present; otherwise show the bundled example.
+if (window.MAGAZINE) render();
+else {
+  document.getElementById('help').innerHTML = 'No <b>magazine.js</b> next to this file, so this is the example. Copy <b>magazine.example.js</b> to <b>magazine.js</b> and edit it.';
+  const s = document.createElement('script'); s.src = 'magazine.example.js'; s.onload = render; document.body.appendChild(s);
+}
+</script>
+</body>
+</html>

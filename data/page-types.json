@@ -1,0 +1,155 @@
+{
+  "license": "CC BY 4.0",
+  "rules": [
+    "Never invent facts, quotes, numbers or reasons",
+    "Skip pages without material",
+    "Stapled booklets need 12, 16, 20, 24 or 28 pages",
+    "Do not use a real magazine's name or logo"
+  ],
+  "pages": [
+    {
+      "id": "cover",
+      "group": "Structure",
+      "content": "Their name as masthead, one portrait, 3 to 4 cover lines, issue number",
+      "needs": "1 vertical portrait"
+    },
+    {
+      "id": "contents",
+      "group": "Structure",
+      "content": "Page numbers and teasers",
+      "needs": "The plan"
+    },
+    {
+      "id": "editor",
+      "group": "Structure",
+      "content": "80 to 150 words from the giver: why this issue exists",
+      "needs": "One honest paragraph"
+    },
+    {
+      "id": "profile",
+      "group": "Structure",
+      "content": "Nickname, sign, signature drink, catchphrase, superpower",
+      "needs": "6 to 10 quick facts"
+    },
+    {
+      "id": "story",
+      "group": "Story",
+      "content": "How you met, told like a feature, with a pull quote",
+      "needs": "First-meeting story, 2 to 4 photos"
+    },
+    {
+      "id": "timeline",
+      "group": "Story",
+      "content": "5 to 10 milestones with years",
+      "needs": "Dates you are sure of"
+    },
+    {
+      "id": "interview",
+      "group": "Story",
+      "content": "Q&A in their voice or yours",
+      "needs": "5 to 8 answers"
+    },
+    {
+      "id": "iconic-texts",
+      "group": "Story",
+      "content": "Screenshots of the best messages with captions",
+      "needs": "3 to 6 screenshots"
+    },
+    {
+      "id": "travel-log",
+      "group": "Story",
+      "content": "Places together, one line each",
+      "needs": "Trip photos"
+    },
+    {
+      "id": "then-and-now",
+      "group": "Story",
+      "content": "Old photo vs new photo",
+      "needs": "2 photos"
+    },
+    {
+      "id": "reasons",
+      "group": "Emotional core",
+      "content": "5 to 22 reasons, each with a real detail",
+      "needs": "Reasons from the giver"
+    },
+    {
+      "id": "quotes",
+      "group": "Emotional core",
+      "content": "Quotes from friends and family, with names",
+      "needs": "3 or more friends' notes"
+    },
+    {
+      "id": "letter",
+      "group": "Emotional core",
+      "content": "The giver's letter, printed exactly as written",
+      "needs": "The letter"
+    },
+    {
+      "id": "wishes",
+      "group": "Emotional core",
+      "content": "Wishes for the year ahead",
+      "needs": "2 to 6 wishes"
+    },
+    {
+      "id": "dictionary",
+      "group": "Fun",
+      "content": "Their phrases and inside jokes as dictionary entries",
+      "needs": "4 to 10 phrases with meanings"
+    },
+    {
+      "id": "numbers",
+      "group": "Fun",
+      "content": "Big real numbers with a line each",
+      "needs": "Numbers you can stand behind"
+    },
+    {
+      "id": "iconic-looks",
+      "group": "Fun",
+      "content": "Outfit photos with fashion-week captions",
+      "needs": "3 to 6 outfit photos"
+    },
+    {
+      "id": "things-they-love",
+      "group": "Fun",
+      "content": "Food, songs, places, rituals as a mood board",
+      "needs": "A list"
+    },
+    {
+      "id": "quiz",
+      "group": "Fun",
+      "content": "Quiz or crossword from shared history",
+      "needs": "8 to 12 clues"
+    },
+    {
+      "id": "playlist",
+      "group": "Fun",
+      "content": "8 to 12 songs with a reason each",
+      "needs": "Songs"
+    },
+    {
+      "id": "photo-full",
+      "group": "Photo",
+      "content": "One photo edge to edge, one caption",
+      "needs": "1 strong photo"
+    },
+    {
+      "id": "photo-spread",
+      "group": "Photo",
+      "content": "4 to 8 photos in a grid",
+      "needs": "4 to 8 photos"
+    },
+    {
+      "id": "photo-dump",
+      "group": "Photo",
+      "content": "Camera-roll collage",
+      "needs": "9 to 16 photos"
+    },
+    {
+      "id": "back",
+      "group": "Structure",
+      "content": "Issue 01. Price: priceless.",
+      "needs": "Nothing"
+    }
+  ]
+}
