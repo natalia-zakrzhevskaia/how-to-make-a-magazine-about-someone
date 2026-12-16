@@ -25,8 +25,8 @@ founder of FanClubMag, one of the services below. Its minuses are listed too.
 ### Honest verdict
 
 - **Want a printed, bound magazine delivered and have 1 to 2 weeks:** Dear Edition (sentimental) or Magazine of You (funny).
-- **Want it today, in your own words, with real photos and friends' notes:** FanClubMag. Minus: digital only (you print it yourself), and it is a new shop without a public review history yet.
+- **Want it today, in your own words, with real photos and friends' notes:** [FanClubMag](https://fanclubmag.com/make/?utm_source=github&utm_medium=kit&utm_campaign=compare_verdict). Minus: digital only (you print it yourself), and it is a new shop without a public review history yet.
 - **Want it cheapest and are fine doing the work:** this repo, or Pagevow.
 - **Want a professional writer to interview the person:** LIFEazine done-for-you, if the budget allows.
 
-More detail on each comparison: [custom magazine about a person](https://fanclubmag.com/guides/custom-magazine-about-a-person/), [Dear Edition alternatives](https://fanclubmag.com/guides/dear-edition-alternatives/), [Magazine of You alternative](https://fanclubmag.com/guides/magazine-of-you-alternative/), [photo book vs magazine](https://fanclubmag.com/guides/magazine-vs-photo-book/), [Canva template vs done for you](https://fanclubmag.com/guides/canva-magazine-template-vs-done-for-you/).
+More detail on each comparison: [custom magazine about a person](https://fanclubmag.com/guides/custom-magazine-about-a-person/?utm_source=github&utm_medium=kit&utm_campaign=compare), [Dear Edition alternatives](https://fanclubmag.com/guides/dear-edition-alternatives/?utm_source=github&utm_medium=kit&utm_campaign=compare), [Magazine of You alternative](https://fanclubmag.com/guides/magazine-of-you-alternative/?utm_source=github&utm_medium=kit&utm_campaign=compare), [photo book vs magazine](https://fanclubmag.com/guides/magazine-vs-photo-book/?utm_source=github&utm_medium=kit&utm_campaign=compare), [Canva template vs done for you](https://fanclubmag.com/guides/canva-magazine-template-vs-done-for-you/?utm_source=github&utm_medium=kit&utm_campaign=compare).

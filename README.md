@@ -2,6 +2,8 @@
 
 **A free, open kit for making a personalized magazine, memory book or "reasons I love you" book about one person**: a best friend, partner, mom, dad, grandparent or coworker. It has AI skills that interview you and write only from your words, 93 interview questions, a page-by-page plan, and a printable template that turns into a 12 to 28 page PDF.
 
+> **No evening to spare?** [FanClubMag](https://fanclubmag.com/make/?utm_source=github&utm_medium=kit&utm_campaign=readme_top) builds the same kind of magazine from your photos and answers: the cover appears right away, the issue is ready the same day, $19. Disclosure: made by the author of this kit. Everything below works without it.
+
 ![A 12-page example issue made with the template](docs/example-issue.png)
 
 *The example issue above ([PDF](docs/example-issue.pdf)) is made from [`template/magazine.example.js`](template/magazine.example.js). Grey boxes are where your photos go.*
@@ -69,9 +71,9 @@ All 24 page types: [`guide/01-page-plan.md`](guide/01-page-plan.md). Stapled boo
 
 If the birthday is tonight, a service can do the layout for you. Honest comparison with prices checked December 8, 2026, minuses included: [`guide/05-tools-compared.md`](guide/05-tools-compared.md).
 
-Disclosure: this kit is made by Natalia Zakrzhevskaia, founder of [FanClubMag](https://fanclubmag.com), a personalized magazine service: 12 to 28 pages about one person from your photos and your own words, digital (PDF, page-turning link and a print-at-home kit), ready the same day, $19. Friends can add notes through one link. It is digital only and does not ship printed copies. The kit works fully without it.
+Disclosure: this kit is made by Natalia Zakrzhevskaia, founder of [FanClubMag](https://fanclubmag.com/?utm_source=github&utm_medium=kit&utm_campaign=readme_disclosure), a personalized magazine service: 12 to 28 pages about one person from your photos and your own words, digital (PDF, page-turning link and a print-at-home kit), ready the same day, $19. Friends can add notes through one link. It is digital only and does not ship printed copies. The kit works fully without it.
 
-Related free guides: [what I love about you book prompts](https://fanclubmag.com/guides/what-i-love-about-you-book-prompts/), [questions to ask grandparents](https://fanclubmag.com/guides/questions-to-ask-grandparents/), [DIY magazine about a friend](https://fanclubmag.com/guides/diy-magazine-about-a-friend/), [how to make a memory book](https://fanclubmag.com/guides/how-to-make-a-memory-book/), [free magazine cover maker](https://fanclubmag.com/cover-maker/). Full list: [`docs/fanclubmag-guides.md`](docs/fanclubmag-guides.md).
+Related free guides: [what I love about you book prompts](https://fanclubmag.com/guides/what-i-love-about-you-book-prompts/?utm_source=github&utm_medium=kit&utm_campaign=readme_guides), [questions to ask grandparents](https://fanclubmag.com/guides/questions-to-ask-grandparents/?utm_source=github&utm_medium=kit&utm_campaign=readme_guides), [DIY magazine about a friend](https://fanclubmag.com/guides/diy-magazine-about-a-friend/?utm_source=github&utm_medium=kit&utm_campaign=readme_guides), [how to make a memory book](https://fanclubmag.com/guides/how-to-make-a-memory-book/?utm_source=github&utm_medium=kit&utm_campaign=readme_guides), [free magazine cover maker](https://fanclubmag.com/cover-maker/?utm_source=github&utm_medium=kit&utm_campaign=readme_guides). Full list: [`docs/fanclubmag-guides.md`](docs/fanclubmag-guides.md).
 
 ## Contributing
 

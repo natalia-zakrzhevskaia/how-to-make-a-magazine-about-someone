@@ -63,11 +63,13 @@ on 150 to 170 gsm silk paper.
 ### How much does a personalized magazine cost?
 DIY: free plus about $10 to $40 for printing. Done-for-you services ranged from about $6
 (simple digital pages) to $67 (printed, shipped) and up to $995 (professional interview),
-as of December 2026. See [`guide/05-tools-compared.md`](guide/05-tools-compared.md).
+as of December 2026; [FanClubMag](https://fanclubmag.com/?utm_source=github&utm_medium=kit&utm_campaign=faq_cost) (digital, same day, by the author of this kit) is $19.
+See [`guide/05-tools-compared.md`](guide/05-tools-compared.md).
 
 ### What is a good last-minute personal gift?
 Anything made of words and photos you already have: a letter, a reasons list, a playlist with
-notes, or a digital magazine. They need no shipping. A PDF magazine can be done tonight.
+notes, or a digital magazine. They need no shipping. A PDF magazine can be done tonight with this kit,
+or in less time with a done-for-you digital service such as [FanClubMag](https://fanclubmag.com/make/?utm_source=github&utm_medium=kit&utm_campaign=faq_last_minute) (disclosure: by the author of this kit).
 
 ### What are good reasons why I love you?
 The ones with a detail only you know. Use the `reasons-i-love-you` skill or the starters in

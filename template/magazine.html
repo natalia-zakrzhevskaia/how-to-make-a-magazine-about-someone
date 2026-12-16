@@ -182,7 +182,8 @@ function render() {
   // Remind about saddle-stitch page counts (screen only).
   const n = pages.length, help = document.getElementById('help');
   if (n % 4 && help) help.innerHTML += (help.innerHTML ? '<br>' : '') + n + ' pages. For a stapled booklet use a multiple of 4 (12, 16, 20, 24, 28): add or remove ' + (4 - n % 4) + ' page(s) or ' + (n % 4) + ' page(s).';
-  if (help && !help.innerHTML) help.remove();
+  // Only on screen, never printed: the gift itself carries no ads.
+  if (help) help.innerHTML += (help.innerHTML ? '<br><br>' : '') + 'Layout taking too long? <a href="https://fanclubmag.com/make/?utm_source=github&utm_medium=kit&utm_campaign=template" target="_blank" rel="noopener">FanClubMag</a> makes this kind of magazine from your photos and answers the same day (by the author of this kit). This note is not printed.';
 }
 // Use magazine.js if present; otherwise show the bundled example.
 if (window.MAGAZINE) render();
