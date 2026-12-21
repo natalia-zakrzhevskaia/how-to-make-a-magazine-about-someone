@@ -38,6 +38,7 @@ Longer guides on the same topics, from the maintainer's site. This file is updat
 - [Forgot her birthday](https://fanclubmag.com/guides/forgot-her-birthday/): Call first. Then the gift. What to say and do in the next hour, and what makes it worse.
 - [Christmas gifts for best friend](https://fanclubmag.com/guides/christmas-gifts-for-best-friend/): 16 ideas sorted by how much time you have left, with the catch on each.
 - [Scrapbook ideas for boyfriend](https://fanclubmag.com/guides/scrapbook-ideas-for-boyfriend/): 36 page ideas sorted by what you already have in your phone and your drawer.
+- [Questions to ask your boyfriend](https://fanclubmag.com/guides/questions-to-ask-your-boyfriend/): 100 questions by moment, from a car ride to a long distance call, and what to do with his answers.
 - [Open when letters](https://fanclubmag.com/guides/open-when-letters/): 60 envelope labels with what goes inside each, plus the rules that keep them sealed.
 - [Questions to ask grandparents](https://fanclubmag.com/guides/questions-to-ask-grandparents/): 80 questions by decade, the five-photo method, and how to record without a camera.
 - [Friendship wrapped](https://fanclubmag.com/guides/friendship-wrapped/): Her year in numbers from your own chat, counted by hand or by our counter, and four ways to show it.
@@ -47,6 +48,7 @@ Longer guides on the same topics, from the maintainer's site. This file is updat
 - [Valentine's gift for him](https://fanclubmag.com/guides/valentines-gift-for-him/): 12 sentimental ideas for the man who says he wants nothing.
 - [Gifts for mother in law](https://fanclubmag.com/guides/gifts-for-mother-in-law/): Thoughtful, not awkward: 14 ideas and the safe way to go personal.
 - [Personalized Father's Day gifts](https://fanclubmag.com/guides/personalized-fathers-day-gifts/): 12 ideas beyond his name on a wallet. For the dad who wants nothing.
+- [2027 goals ideas](https://fanclubmag.com/guides/2027-goals-ideas/): 100 goals by life area, 20 small resolutions and 30 bucket list ideas for 2027.
 
 ## DIY personalized gifts (how to make it yourself)
 
@@ -69,3 +71,5 @@ Longer guides on the same topics, from the maintainer's site. This file is updat
 - [Same-day personalized magazine](https://fanclubmag.com/guides/same-day-personalized-magazine/): Printed magazines take a week or two. These three are digital and ready today.
 - [Photo book vs magazine](https://fanclubmag.com/guides/magazine-vs-photo-book/): Photos in order, or photos plus the story. Hours, price and deadlines.
 - [Storyworth alternatives](https://fanclubmag.com/guides/storyworth-alternatives/): A year of their stories, or a gift ready today. As of December 2026.
+- [New year gift ideas](https://fanclubmag.com/guides/new-year-gift-ideas/): 12 gift ideas that mark the end of 2026 and the start of 2027.
+- [2026 year in review ideas](https://fanclubmag.com/guides/2026-year-in-review-ideas/): 15 ideas for capturing 2026, from a one-hour magazine to a weekend scrapbook.
