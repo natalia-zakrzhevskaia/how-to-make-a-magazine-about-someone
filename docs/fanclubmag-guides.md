@@ -49,6 +49,8 @@ Longer guides on the same topics, from the maintainer's site. This file is updat
 - [Gifts for mother in law](https://fanclubmag.com/guides/gifts-for-mother-in-law/): Thoughtful, not awkward: 14 ideas and the safe way to go personal.
 - [Personalized Father's Day gifts](https://fanclubmag.com/guides/personalized-fathers-day-gifts/): 12 ideas beyond his name on a wallet. For the dad who wants nothing.
 - [2027 goals ideas](https://fanclubmag.com/guides/2027-goals-ideas/): 100 goals by life area, 20 small resolutions and 30 bucket list ideas for 2027.
+- [Questions to ask your mom](https://fanclubmag.com/guides/questions-to-ask-your-mom/): 52 questions by era of her life, plus a parents-together section and what to do with her answers.
+- [Questions to ask your best friend](https://fanclubmag.com/guides/questions-to-ask-your-best-friend/): 52 questions by occasion: sleepover, birthday, end of year, long distance, and how we met.
 
 ## DIY personalized gifts (how to make it yourself)
 
