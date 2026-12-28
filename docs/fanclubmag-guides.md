@@ -51,6 +51,10 @@ Longer guides on the same topics, from the maintainer's site. This file is updat
 - [2027 goals ideas](https://fanclubmag.com/guides/2027-goals-ideas/): 100 goals by life area, 20 small resolutions and 30 bucket list ideas for 2027.
 - [Questions to ask your mom](https://fanclubmag.com/guides/questions-to-ask-your-mom/): 52 questions by era of her life, plus a parents-together section and what to do with her answers.
 - [Questions to ask your best friend](https://fanclubmag.com/guides/questions-to-ask-your-best-friend/): 52 questions by occasion: sleepover, birthday, end of year, long distance, and how we met.
+- [End of year questions](https://fanclubmag.com/guides/end-of-year-reflection-questions/): 50 questions in six groups to close 2026 and step into 2027 with something real.
+- [Word of the year ideas](https://fanclubmag.com/guides/word-of-the-year-ideas/): 100 words in seven groups, plus a guide to picking one that fits someone else's year.
+- [2027 bucket list ideas](https://fanclubmag.com/guides/bucket-list-ideas-2027/): 100 ideas for 2027 by size and company, plus a section for what you already checked off this year.
+- [New year journal prompts 2027](https://fanclubmag.com/guides/new-year-journal-prompts-2027/): 50 prompts in three parts: closing 2026, the people in it, and opening 2027.
 
 ## DIY personalized gifts (how to make it yourself)
 
